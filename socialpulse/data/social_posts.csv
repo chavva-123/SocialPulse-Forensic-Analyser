@@ -1,0 +1,41 @@
+post_id,timestamp,username,text,platform
+P001,2026-11-01 09:15:00,@maya_reads,I received a message asking me to verify my bank account through a link. Is this real? #scamalert @cyberhelp,PublicForum
+P002,2026-11-01 10:20:00,@tech_updates,Our community meeting is scheduled for Friday at 5 PM.,PublicForum
+P003,2026-11-01 11:05:00,@quick_cash,Guaranteed prize! Claim your free reward now by sending your OTP.,MicroBlog
+P004,2026-11-01 12:40:00,@safe_net,Never share your password or OTP with anyone. Report suspicious messages. #staysafe,MicroBlog
+P005,2026-11-02 08:30:00,@news_watch,A public post contains a direct threat to harm a named person.,PublicForum
+P006,2026-11-02 09:10:00,@daily_food,Sharing my favourite breakfast recipe today.,PhotoShare
+P007,2026-11-02 13:25:00,@deal_alert,Limited offer: click this link and enter your card details to receive cashback. #fakeoffer @dealwatch,MicroBlog
+P008,2026-11-02 17:45:00,@campus_group,The library will remain open until 8 PM this week.,PublicForum
+P009,2026-11-03 07:55:00,@unknown_sender,Your account will be blocked. Verify your account immediately using this link.,MicroBlog
+P010,2026-11-03 10:05:00,@garden_club,The flowers are blooming beautifully after the rain.,PhotoShare
+P011,2026-11-03 14:15:00,@alert_team,I will find you and hurt you. This is a direct threat.,PublicForum
+P012,2026-11-03 19:00:00,@crypto_offer,Invest today for guaranteed profit with zero risk. Send money now.,MicroBlog
+P013,2026-11-04 08:10:00,@student_help,Can someone explain how to reset a forgotten password safely?,PublicForum
+P014,2026-11-04 09:50:00,@prize_claim,Congratulations! You won a lottery. Pay a processing fee to claim your prize. #lotteryscam,MicroBlog
+P015,2026-11-04 12:00:00,@local_events,The weekend book fair starts tomorrow.,PhotoShare
+P016,2026-11-04 16:30:00,@watchful_user,This post says someone will attack the office tomorrow.,PublicForum
+P017,2026-11-05 08:45:00,@secure_banking,"Banks will never ask for your OTP, PIN or password in a social media message.",MicroBlog
+P018,2026-11-05 11:20:00,@fast_loan,Instant loan approved. Pay an upfront fee to release your funds.,MicroBlog
+P019,2026-11-05 15:10:00,@music_fan,Listening to a new album on my way home.,PhotoShare
+P020,2026-11-05 18:05:00,@angry_post,I am going to hurt you if you come here again.,PublicForum
+P021,2026-11-06 07:40:00,@help_desk,Use the official website to check whether a message is genuine.,PublicForum
+P022,2026-11-06 09:35:00,@free_gift,Free gift card available. Click here and provide your password to claim. #giveaway @reportscams,MicroBlog
+P023,2026-11-06 13:00:00,@sports_chat,Great match yesterday. Congratulations to the winning team!,PublicForum
+P024,2026-11-06 17:25:00,@threat_watch,I will make you pay and cause serious harm.,MicroBlog
+P025,2026-11-07 08:15:00,@job_offer_now,Work from home and earn a huge income. Pay a registration fee first.,MicroBlog
+P026,2026-11-07 10:45:00,@community_news,The road repair work is expected to finish next week.,PublicForum
+P027,2026-11-07 14:50:00,@security_alert,Someone posted a threat to attack the event venue.,PublicForum
+P028,2026-11-07 20:10:00,@winner_notice,You are selected as a winner. Send your bank details to receive the cash prize.,MicroBlog
+P029,2026-11-08 09:05:00,@photo_diary,A peaceful morning walk in the park.,PhotoShare
+P030,2026-11-08 11:30:00,@suspicious_link,Urgent: verify your account now or it will be suspended. Click this link.,MicroBlog
+P031,2026-11-08 15:40:00,@public_safety,"If you see a credible threat, preserve the post details and report it to the platform. #onlinesafety",PublicForum
+P032,2026-11-08 18:20:00,@danger_message,I will attack you and cause harm tonight.,MicroBlog
+P033,2026-11-09 08:00:00,@market_chat,The market is open from 9 AM to 3 PM.,PublicForum
+P034,2026-11-09 10:25:00,@cashback_now,Claim guaranteed cashback. Pay a small fee and share your OTP.,MicroBlog
+P035,2026-11-09 13:45:00,@school_updates,The examination timetable has been published.,PublicForum
+P036,2026-11-09 17:15:00,@threatening_words,I will hurt you and attack your property.,MicroBlog
+P037,2026-11-10 07:50:00,@account_help,I think this message is a scam because it asks for my PIN.,PublicForum
+P038,2026-11-10 10:10:00,@bonus_offer,You have won a free bonus. Click the link and pay a processing fee.,MicroBlog
+P039,2026-11-10 14:35:00,@city_updates,The public park will host a cultural event this Sunday.,PhotoShare
+P040,2026-11-10 19:05:00,@direct_threat,I will find you and attack you. You should be afraid.,PublicForum

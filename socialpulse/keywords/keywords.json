@@ -1,0 +1,8 @@
+{
+  "threat": [
+    "attack", "bomb", "kill", "weapon", "hack", "breach", "exploit", "malware", "ddos"
+  ],
+  "scam": [
+    "free", "winner", "urgent", "crypto", "verify", "password", "prize", "giveaway", "click"
+  ]
+}

@@ -1,0 +1,213 @@
+[
+  {
+    "index": 0,
+    "date": "2026-11-01",
+    "user": "@maya_reads",
+    "text": "I received a message asking me to verify my bank account through a link. Is this real? #scamalert @cyberhelp",
+    "category": "scam",
+    "score": 1,
+    "matched_threats": [],
+    "matched_scams": [
+      "verify"
+    ]
+  },
+  {
+    "index": 2,
+    "date": "2026-11-01",
+    "user": "@quick_cash",
+    "text": "Guaranteed prize! Claim your free reward now by sending your OTP.",
+    "category": "scam",
+    "score": 2,
+    "matched_threats": [],
+    "matched_scams": [
+      "free",
+      "prize"
+    ]
+  },
+  {
+    "index": 3,
+    "date": "2026-11-01",
+    "user": "@safe_net",
+    "text": "Never share your password or OTP with anyone. Report suspicious messages. #staysafe",
+    "category": "scam",
+    "score": 1,
+    "matched_threats": [],
+    "matched_scams": [
+      "password"
+    ]
+  },
+  {
+    "index": 6,
+    "date": "2026-11-02",
+    "user": "@deal_alert",
+    "text": "Limited offer: click this link and enter your card details to receive cashback. #fakeoffer @dealwatch",
+    "category": "scam",
+    "score": 1,
+    "matched_threats": [],
+    "matched_scams": [
+      "click"
+    ]
+  },
+  {
+    "index": 8,
+    "date": "2026-11-03",
+    "user": "@unknown_sender",
+    "text": "Your account will be blocked. Verify your account immediately using this link.",
+    "category": "scam",
+    "score": 1,
+    "matched_threats": [],
+    "matched_scams": [
+      "verify"
+    ]
+  },
+  {
+    "index": 12,
+    "date": "2026-11-04",
+    "user": "@student_help",
+    "text": "Can someone explain how to reset a forgotten password safely?",
+    "category": "scam",
+    "score": 1,
+    "matched_threats": [],
+    "matched_scams": [
+      "password"
+    ]
+  },
+  {
+    "index": 13,
+    "date": "2026-11-04",
+    "user": "@prize_claim",
+    "text": "Congratulations! You won a lottery. Pay a processing fee to claim your prize. #lotteryscam",
+    "category": "scam",
+    "score": 1,
+    "matched_threats": [],
+    "matched_scams": [
+      "prize"
+    ]
+  },
+  {
+    "index": 15,
+    "date": "2026-11-04",
+    "user": "@watchful_user",
+    "text": "This post says someone will attack the office tomorrow.",
+    "category": "threat",
+    "score": 2,
+    "matched_threats": [
+      "attack"
+    ],
+    "matched_scams": []
+  },
+  {
+    "index": 16,
+    "date": "2026-11-05",
+    "user": "@secure_banking",
+    "text": "Banks will never ask for your OTP, PIN or password in a social media message.",
+    "category": "scam",
+    "score": 1,
+    "matched_threats": [],
+    "matched_scams": [
+      "password"
+    ]
+  },
+  {
+    "index": 21,
+    "date": "2026-11-06",
+    "user": "@free_gift",
+    "text": "Free gift card available. Click here and provide your password to claim. #giveaway @reportscams",
+    "category": "scam",
+    "score": 3,
+    "matched_threats": [],
+    "matched_scams": [
+      "click",
+      "free",
+      "password"
+    ]
+  },
+  {
+    "index": 26,
+    "date": "2026-11-07",
+    "user": "@security_alert",
+    "text": "Someone posted a threat to attack the event venue.",
+    "category": "threat",
+    "score": 2,
+    "matched_threats": [
+      "attack"
+    ],
+    "matched_scams": []
+  },
+  {
+    "index": 27,
+    "date": "2026-11-07",
+    "user": "@winner_notice",
+    "text": "You are selected as a winner. Send your bank details to receive the cash prize.",
+    "category": "scam",
+    "score": 2,
+    "matched_threats": [],
+    "matched_scams": [
+      "prize",
+      "winner"
+    ]
+  },
+  {
+    "index": 29,
+    "date": "2026-11-08",
+    "user": "@suspicious_link",
+    "text": "Urgent: verify your account now or it will be suspended. Click this link.",
+    "category": "scam",
+    "score": 3,
+    "matched_threats": [],
+    "matched_scams": [
+      "click",
+      "urgent",
+      "verify"
+    ]
+  },
+  {
+    "index": 31,
+    "date": "2026-11-08",
+    "user": "@danger_message",
+    "text": "I will attack you and cause harm tonight.",
+    "category": "threat",
+    "score": 2,
+    "matched_threats": [
+      "attack"
+    ],
+    "matched_scams": []
+  },
+  {
+    "index": 35,
+    "date": "2026-11-09",
+    "user": "@threatening_words",
+    "text": "I will hurt you and attack your property.",
+    "category": "threat",
+    "score": 2,
+    "matched_threats": [
+      "attack"
+    ],
+    "matched_scams": []
+  },
+  {
+    "index": 37,
+    "date": "2026-11-10",
+    "user": "@bonus_offer",
+    "text": "You have won a free bonus. Click the link and pay a processing fee.",
+    "category": "scam",
+    "score": 2,
+    "matched_threats": [],
+    "matched_scams": [
+      "click",
+      "free"
+    ]
+  },
+  {
+    "index": 39,
+    "date": "2026-11-10",
+    "user": "@direct_threat",
+    "text": "I will find you and attack you. You should be afraid.",
+    "category": "threat",
+    "score": 2,
+    "matched_threats": [
+      "attack"
+    ],
+    "matched_scams": []
+  }
+]
